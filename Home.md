@@ -1,5 +1,5 @@
 # Amie Shanaya Wijeratne 
-# Student id: 22012825
+# Student ID: 22012825
 ## Course: BSc (Hons) Cybersecurity 
 
 ## CO452 Lesson: Wed 9:00 Nick
