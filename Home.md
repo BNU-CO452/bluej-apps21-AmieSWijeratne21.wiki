@@ -3,7 +3,7 @@
 ## Course: BSc (Hons) Cybersecurity 
 
 ## CO452 Lesson: Wed 9:00 Nick
-1. [App21-01-Enrollments]()   
+1. [App21-01-Enrollments](https://github.com/BNU-CO452/BlueJ-Apps/wiki/App-211)   
 2. [App21-02-Grades]()   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
