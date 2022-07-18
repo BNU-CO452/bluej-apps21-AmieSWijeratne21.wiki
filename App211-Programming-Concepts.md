@@ -3,8 +3,8 @@
 
 ## Testing Requirements Stage 1
 
-![Enrolments Tests Stage 1]((https://user-images.githubusercontent.com/72076192/179530745-7459f04c-6ea7-4784-a7a3-5b6b44fa1759.PNG)
-) 
+![Enrolments Tests Stage 1] ![Enrol a student on a course](https://user-images.githubusercontent.com/72076192/179531024-7f716af2-3ba1-4874-b401-d520670c75a2.PNG)
+
 
 [Tests Stage 1]()
 
