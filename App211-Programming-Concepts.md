@@ -6,7 +6,9 @@
 ![Enrolments Tests Stage 1] ![Enrol a student on a course](https://user-images.githubusercontent.com/72076192/179531024-7f716af2-3ba1-4874-b401-d520670c75a2.PNG)
 
 
-[Tests Stage 1]()
+[Tests Stage 1](
+![Test1](https://user-images.githubusercontent.com/72076192/179531223-b647bed0-4362-44a5-aedb-3a2170149e27.PNG)
+)
 
 ### Testing Requirements Stage 2
 1. Create a new module with code "**CO452**" and title "**Programming Concepts**"
