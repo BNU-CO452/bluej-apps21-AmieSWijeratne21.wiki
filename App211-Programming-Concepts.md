@@ -1,13 +1,13 @@
 # App21-01 Student Enrolments
 ![App211-enrollments] 
-![Enrol a student on a course](https://user-images.githubusercontent.com/72076192/179535169-29ab3e50-efe6-422b-90a9-939719154675.PNG)
+![Enrol a student on a course](https://user-images.githubusercontent.com/72076192/179549570-a57b5b08-57e7-4899-831b-3462c7e88679.PNG)
+
 
 
 ## Testing Requirements Stage 1
 
 ![Enrolments Tests Stage 1] 
-![Enrol a student on a course](https://user-images.githubusercontent.com/72076192/179534797-3693ebb6-bcdb-42d9-870c-b0e658a0cfe2.PNG)
-
+[test2.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9133363/test2.txt)
 
 
 [Tests Stage 1] 
