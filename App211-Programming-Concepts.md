@@ -1,5 +1,5 @@
 # App21-01 Student Enrolments
-![App211-enrollments](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App211a.jpg)
+![App211-enrollments] ![(https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App211a.jpg)]
 
 ## Testing Requirements Stage 1
 
