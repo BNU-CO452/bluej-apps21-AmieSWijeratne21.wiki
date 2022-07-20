@@ -36,14 +36,11 @@
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
 
-This is produced using the BlueJ extension called UML Class Icons just to show the difference between a full UML class diagram and the simple class diagram produced by BlueJ.
-    
-[How to Install BlueJ Extensions ](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BlueJ-Extensions)
 
-## Example Evaluation
-*Usually completed by the student*
-1. A course does not contain a list of students
+## Evaluation
+
+1. The course does not contain a list of students
 2. Course can only access a single Module
 3. There is no user interface and the program can only be used in BlueJ
-4. There is no connection between a Student and a Module
+4. There is a connection between a Student and a Module
 5. No information can be stored on a students grades or marks
