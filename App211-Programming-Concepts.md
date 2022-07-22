@@ -7,10 +7,12 @@
 ## Testing Requirements Stage 1
 
 ![Enrolments Tests Stage 1] 
+
 [test2.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9133363/test2.txt)
 
 
 [Tests Stage 1] 
+
 ![Test1](https://user-images.githubusercontent.com/72076192/179534746-66fee0df-cd27-44f4-a82c-b77a299bfb14.PNG)
 
 
