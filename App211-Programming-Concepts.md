@@ -21,7 +21,8 @@
 ![test1.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168801/test1.txt)
 
 [Tests Stage 2]
-[Test Stage 2.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168941/Test.Stage.2.txt)
+![Test Stage 2](https://user-images.githubusercontent.com/72076192/180472765-b1e232d7-200d-4661-bdbc-1bf19ed5f0b6.PNG)
+
 
 ![Print out the details of this module with Credit at 0](https://user-images.githubusercontent.com/72076192/180471649-305ffd1b-0371-44f9-a3a0-4eeec3a90bba.PNG)
 
