@@ -11,7 +11,7 @@
 
 ![Enrolments Tests Stage 1] 
 
-[test2.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9133363/test2.txt)
+(https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9133363/test2.txt)
 
 
 [Tests Stage 1] 
