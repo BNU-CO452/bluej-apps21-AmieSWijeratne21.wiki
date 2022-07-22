@@ -17,12 +17,15 @@
 
 ### Testing Requirements Stage 2
 
-
-     
-[test1.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168801/test1.txt)
-
 [Tests Stage 1] 
+![test1.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168801/test1.txt)
+
 [Tests Stage 2]
+[Test Stage 2.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168941/Test.Stage.2.txt)
+![Print out the details of this module with Credit at 0](https://user-images.githubusercontent.com/72076192/180471649-305ffd1b-0371-44f9-a3a0-4eeec3a90bba.PNG)
+![Set the credit for this module to 15](https://user-images.githubusercontent.com/72076192/180471653-1ed15397-a124-4bee-88ff-4ef1c509b6cf.PNG)
+
+
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
