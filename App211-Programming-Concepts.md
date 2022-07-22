@@ -16,23 +16,13 @@
 
 
 ### Testing Requirements Stage 2
-1. Create a new module with code "**CO452**" and title "**Programming Concepts**"
-3. Print out the details of this module (credit should be 0)
-2. Set the credit for this module to **15**
-3. Print out the details of this module again
-4. Print out the course's module details (exception thrown!)
-5. Add this module as part of the course
-6. Print out the details of the course's module
 
-### Student Testing
 
-  
-
-*To be replaced by links to the students own text files*        
+     
 [test1.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168801/test1.txt)
 
-[Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
-[Tests Stage 2](/github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
+[Tests Stage 1] 
+[Tests Stage 2]
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
