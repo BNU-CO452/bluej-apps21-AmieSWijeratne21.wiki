@@ -23,7 +23,7 @@
 ### Testing Requirements Stage 2
 
 [Tests Stage 1] 
-![test1.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168801/test1.txt)
+![test1.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/blob/master/app211-enrollments/tests/Test%20Stage%201.txt)
 
 [Tests Stage 2]
 ![Test Stage 2](https://user-images.githubusercontent.com/72076192/180472765-b1e232d7-200d-4661-bdbc-1bf19ed5f0b6.PNG)
