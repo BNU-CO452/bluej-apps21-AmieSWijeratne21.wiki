@@ -29,6 +29,7 @@
   
 
 *To be replaced by links to the students own text files*        
+[test1.txt](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/files/9168801/test1.txt)
 
 [Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
 [Tests Stage 2](/github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/Tests02.txt)
