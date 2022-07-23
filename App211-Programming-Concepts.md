@@ -36,7 +36,7 @@
 
 
 ## BlueJ UML Design
-![App211 Class Diagram]()
+![App211 Class Diagram](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/blob/master/app211-enrollments/tests/UML%20Class%20Diagram.PNG)
 
 
 ## Evaluation
