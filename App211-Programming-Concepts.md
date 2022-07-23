@@ -11,7 +11,7 @@
 
 [Enrolments Tests Stage 1] 
 
-![Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/blob/master/app211-enrollments/tests/Test%20Stage%201.txt)
+[Enrolments Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AmieSWijeratne21/blob/master/app211-enrollments/tests/Test%20Stage%201.txt)
 
 
 [Tests Stage 1] 
