@@ -1,4 +1,4 @@
-## ### ## **App21-02: Grades**
+**App21-02: Grades**
 
 The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course. To complete a module the students must be awarded a mark of 40% or more.
 
@@ -41,10 +41,13 @@ Marks are always whole numbers and they can be converted into grades using the f
 Add a list of students to the course class.
 Print out an enrolment list for a course.
 
+
 **Design**
 To be replaced by the student
 
+
 **Class Diagram**
+
 
 **Testing Stage 1**
 The following tests should be carried out first without any coding:-
