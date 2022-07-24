@@ -1,4 +1,4 @@
-App21-02: Grades
+## ### ## **App21-02: Grades**
 
 The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course. To complete a module the students must be awarded a mark of 40% or more.
 
@@ -7,6 +7,7 @@ In this first version of the App you can assume that there will only ever be fou
 You can use an ArrayList to store 4 modules, or you can simply have four attributes in a Course, one for each of the modules.
 
 **Basic Requirements**
+
 The application must have the following features
 
 1. It can create a Student object.
@@ -19,6 +20,7 @@ The application must have the following features
 8. The student's course and four modules can be printed
 
 **Main Requirements**
+
 1. A percentage mark (0-100) can be awarded to a student for each module
 2. The course and its four modules and the marks can be printed.
 3. A grade can be calculated and printed for each mark
@@ -35,6 +37,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 * Marks 70 - 100 = A
 
 **Advanced Requirements**
+
 Add a list of students to the course class.
 Print out an enrolment list for a course.
 
